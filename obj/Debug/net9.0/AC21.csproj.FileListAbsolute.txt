@@ -1,0 +1,28 @@
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC21\AC21-main\bin\Debug\net9.0\AC21.exe
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC21\AC21-main\bin\Debug\net9.0\AC21.deps.json
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC21\AC21-main\bin\Debug\net9.0\AC21.runtimeconfig.json
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC21\AC21-main\bin\Debug\net9.0\AC21.dll
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC21\AC21-main\bin\Debug\net9.0\AC21.pdb
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC21\AC21-main\obj\Debug\net9.0\AC21.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC21\AC21-main\obj\Debug\net9.0\AC21.AssemblyInfoInputs.cache
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC21\AC21-main\obj\Debug\net9.0\AC21.AssemblyInfo.cs
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC21\AC21-main\obj\Debug\net9.0\AC21.csproj.CoreCompileInputs.cache
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC21\AC21-main\obj\Debug\net9.0\AC21.dll
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC21\AC21-main\obj\Debug\net9.0\refint\AC21.dll
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC21\AC21-main\obj\Debug\net9.0\AC21.pdb
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC21\AC21-main\obj\Debug\net9.0\AC21.genruntimeconfig.cache
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC21\AC21-main\obj\Debug\net9.0\ref\AC21.dll
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC21 V2.0\bin\Debug\net9.0\AC21.exe
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC21 V2.0\bin\Debug\net9.0\AC21.deps.json
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC21 V2.0\bin\Debug\net9.0\AC21.runtimeconfig.json
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC21 V2.0\bin\Debug\net9.0\AC21.dll
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC21 V2.0\bin\Debug\net9.0\AC21.pdb
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC21 V2.0\obj\Debug\net9.0\AC21.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC21 V2.0\obj\Debug\net9.0\AC21.AssemblyInfoInputs.cache
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC21 V2.0\obj\Debug\net9.0\AC21.AssemblyInfo.cs
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC21 V2.0\obj\Debug\net9.0\AC21.csproj.CoreCompileInputs.cache
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC21 V2.0\obj\Debug\net9.0\AC21.dll
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC21 V2.0\obj\Debug\net9.0\refint\AC21.dll
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC21 V2.0\obj\Debug\net9.0\AC21.pdb
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC21 V2.0\obj\Debug\net9.0\AC21.genruntimeconfig.cache
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC21 V2.0\obj\Debug\net9.0\ref\AC21.dll
